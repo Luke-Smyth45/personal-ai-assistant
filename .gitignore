@@ -1,0 +1,5 @@
+assistant.db
+due.log
+__pycache__/
+*.pyc
+.env
